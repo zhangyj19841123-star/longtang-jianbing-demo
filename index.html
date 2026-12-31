@@ -10,10 +10,10 @@
 <style>
 *{box-sizing:border-box}
 body,html{width:100%;height:100%;margin:0;overflow:hidden;background:#402214;touch-action:none;overscroll-behavior:none}
-body:before{content:"";position:fixed;inset:-45px;background:linear-gradient(#3b1c0c66,#2b10067d),url(art/street.jpg) center 54%/cover;filter:blur(30px)}
 canvas{touch-action:none;position:absolute;inset:0;width:100%;height:100%;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
-#safe{position:absolute;visibility:hidden;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+#safe{position:absolute;visibility:hidden;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+@supports(height:100dvh){html,body{height:100dvh;width:100dvw}}
 </style>
 </head>
-<body><div id="safe"></div><canvas aria-label="弄堂煎饼，60秒制作挑战"></canvas><script src="play.js"></script></body>
+<body><div id="safe"></div><canvas aria-label="弄堂煎饼，60秒制作挑战"></canvas><script src="play.js?v=2"></script></body>
 </html>
